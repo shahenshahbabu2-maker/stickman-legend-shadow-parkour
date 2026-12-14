@@ -1,0 +1,6 @@
+{
+  "name": "Stickman Legend: Shadow Parkour",
+  "description": "A fast-paced 2D neon shadow stickman parkour adventure featuring 100 levels across 6 worlds, boss battles, 5 game modes, skins, power-ups, and responsive desktop and mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
